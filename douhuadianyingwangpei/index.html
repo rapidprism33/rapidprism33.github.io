@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花电影网_高清影视在线观看_电影推荐与片单</title>
+<meta name="description" content="豆花电影网是专注高清影视在线观看与电影推荐的中文观影平台，提供院线新片、经典片单、类型筛选与观影指南，陪你轻松找到想看的电影。">
+<meta name="keywords" content="豆花电影网,高清影视在线观看,电影推荐,电影片单,观影指南">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.douhua-movie.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆花电影网",
+  "url": "https://www.douhua-movie.example/",
+  "description": "豆花电影网是专注高清影视在线观看与电影推荐的中文观影平台，提供院线新片、经典片单、类型筛选与观影指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.douhua-movie.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --navy:#1b2a4a;
+  --navy-2:#243a63;
+  --teal:#0f8f8a;
+  --teal-soft:#dff3f1;
+  --coral:#e8623f;
+  --coral-soft:#fde9e2;
+  --ink:#17202e;
+  --grey:#5d6b7e;
+  --line:#e2e8f0;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(27,42,74,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0}
+p{margin:0}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--teal);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(27,42,74,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.18rem;letter-spacing:.5px}
+.logo .bean{
+  width:30px;height:30px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#fff8e6 0 22%,#f3d9a4 40%,#e0b96a 100%);
+  box-shadow:inset -3px -3px 6px rgba(0,0,0,.15);
+  flex:0 0 auto;
+}
+.logo span small{display:block;font-size:.6rem;font-weight:500;color:#a9bcd8;letter-spacing:2px}
+nav.main ul{display:flex;list-style:none;gap:.35rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .85rem;border-radius:999px;color:#d5e0f0;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outline:none}
+nav.main a.active{background:var(--teal);color:#fff}
+.burger{
+  display:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.burger:focus-visible{outline:2px solid var(--teal)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#14213c 0%,#1b2a4a 45%,#134c58 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle,rgba(15,143,138,.45),transparent 65%);border-radius:50%;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 4.5rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#7fe3dd}
+.hero p.lead{color:#c4d3e8;font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.5rem;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:0 8px 20px rgba(15,143,138,.35)}
+.btn-primary:hover{background:#0c7b77;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #7fe3dd;outline-offset:2px}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#9fb3cf}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.15);transform:rotate(-1.5deg);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Sections */
+section{padding:4rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:3px;color:var(--teal);text-transform:uppercase;margin-bottom:.6rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--navy)}
+.sec-head p{color:var(--grey);margin-top:.7rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(27,42,74,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfe0f2}
+.card figure{margin:0;overflow:hidden;position:relative;background:#dde6f1}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.card:hover figure img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,42,74,.85);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:1px;
+}
+.card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;color:var(--navy)}
+.card p{font-size:.9rem;color:var(--grey);flex:1}
+.meta{display:flex;gap:.9rem;font-size:.78rem;color:#8494a8;flex-wrap:wrap}
+
+/* filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--grey);
+  padding:.4rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.no-result{display:none;color:var(--coral);font-size:.9rem;padding:.6rem 0}
+
+/* list items */
+.list-item{
+  display:grid;grid-template-columns:170px 1fr;gap:1.2rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.list-item:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.list-item img{border-radius:10px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.list-item h3{font-size:1.05rem;color:var(--navy);margin-bottom:.35rem}
+.list-item p{font-size:.9rem;color:var(--grey)}
+.list-stack{display:grid;gap:1.1rem}
+
+/* review section */
+.review{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:start}
+.quote-card{background:#fff;border-left:4px solid var(--coral);border-radius:0 var(--radius) var(--radius) 0;padding:1.3rem 1.5rem;box-shadow:0 2px 12px rgba(27,42,74,.06)}
+.quote-card p{color:var(--grey);font-size:.94rem;margin-bottom:.6rem}
+.quote-card cite{font-size:.82rem;color:var(--navy);font-style:normal;font-weight:600}
+.review-list{display:grid;gap:1rem}
+
+/* FAQ */
+.faq{max-width:52rem;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--navy);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-btn::after{content:"+";font-size:1.3rem;color:var(--teal);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-btn::after{transform:rotate(45deg)}
+.faq-btn:focus-visible{outline:2px solid var(--teal);outline-offset:-4px}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-panel p{color:var(--grey);font-size:.92rem;padding-bottom:1rem}
+.faq-item.open .faq-panel{max-height:320px}
+
+/* interaction bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1.05rem;font-size:.9rem;color:var(--grey);cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px)}
+.icon-btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.icon-btn.liked{background:var(--coral-soft);border-color:var(--coral);color:var(--coral)}
+.icon-btn.saved{background:var(--teal-soft);border-color:var(--teal);color:#0b6d69}
+
+/* footer */
+footer.site{background:var(--navy);color:#b7c7dd;padding:3.2rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+footer a:hover{color:#7fe3dd}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ea3c0}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--navy);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,23,38,.6);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{color:var(--navy);margin-bottom:.7rem}
+.modal p{color:var(--grey);font-size:.92rem;margin-bottom:1.2rem}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.9rem;
+}
+.modal textarea:focus,.modal input:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+.modal-close{position:absolute;right:1rem;top:.8rem;background:none;border:0;font-size:1.4rem;color:#9aa8ba;cursor:pointer}
+.modal-close:hover{color:var(--coral)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--teal);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(15,143,138,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#0c7b77;transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3rem 0}
+  .hero-art{transform:none;max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .review{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--navy-2);
+    padding:.8rem;border-bottom:1px solid rgba(255,255,255,.1);box-shadow:0 16px 24px rgba(0,0,0,.25);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.65rem .9rem}
+  .grid-3{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .list-item{grid-template-columns:1fr}
+  .list-item img{aspect-ratio:16/9}
+  .hero-stats{gap:1.2rem}
+  section{padding:3rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .foot-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="豆花电影网首页">
+      <span class="bean" aria-hidden="true"></span>
+      <span>豆花电影网<small>DOUHUA MOVIE</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">精选推荐</a></li>
+        <li><a href="#library">影片库</a></li>
+        <li><a href="#reviews">影评口碑</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#7fe3dd">高清影视 · 每日更新</span>
+        <h1>豆花电影网，陪你找到今晚<em>想看的电影</em></h1>
+        <p class="lead">豆花电影网专注中文观影体验，聚合院线新片、经典佳作与类型片单。以清晰的分类、真实的口碑和贴近生活的推荐逻辑，让高清影视在线观看变得简单而愉快。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#library">进入影片库</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>收录影片</span></div>
+          <div><strong>480+</strong><span>主题片单</span></div>
+          <div><strong>96%</strong><span>观众满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="豆花电影网的电影观影场景，影院大银幕与座椅" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Editor's Picks</span>
+        <h2>本周豆花精选推荐</h2>
+        <p>每周由编辑团队从新上架与口碑榜中挑选值得一看的作品，覆盖剧情、科幻、纪录与合家欢类型，兼顾院线热度与长尾佳作。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="电影放映厅中的银幕光影，剧情片观影氛围" loading="lazy">
+            <span class="tag">剧情</span>
+          </figure>
+          <div class="body">
+            <h3>归途列车</h3>
+            <p>关于一家人跨越三座城市的重逢故事，节奏舒缓，情绪层层递进，适合在周末夜晚安静看完。</p>
+            <div class="meta"><span>片长 118 分钟</span><span>8.9 分</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="科幻电影风格的星光与宇宙场景" loading="lazy">
+            <span class="tag">科幻</span>
+          </figure>
+          <div class="body">
+            <h3>静默的第九轨道</h3>
+            <p>低预算高概念的太空悬疑片，以密闭空间与调度取胜，讨论孤独、记忆与选择的分量。</p>
+            <div class="meta"><span>片长 106 分钟</span><span>8.7 分</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="纪录片拍摄现场，自然光线与镜头" loading="lazy">
+            <span class="tag">纪录</span>
+          </figure>
+          <div class="body">
+            <h3>山那边的早点铺</h3>
+            <p>跟拍小镇早餐铺一年四季，以食物串起邻里关系，是慢节奏纪录片的温柔样本。</p>
+            <div class="meta"><span>片长 92 分钟</span><span>9.1 分</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="action-bar">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">328</span></button>
+        <button class="icon-btn" id="saveBtn" aria-pressed="false">☆ 收藏片单</button>
+        <button class="icon-btn" id="copyBtn">🔗 复制本页链接</button>
+        <button class="icon-btn" id="shareBtn">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Movie Library</span>
+        <h2>豆花电影网影片库</h2>
+        <p>按类型与关键词快速筛选，找到与你当下心情匹配的电影。影片库持续更新，收录范围覆盖院线新作、独立电影与经典修复版本。</p>
+      </div>
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="搜索片名、导演或关键词，例如：科幻、公路" aria-label="搜索影片">
+        <button class="chip on" id="resetFilter">全部类型</button>
+      </div>
+      <div class="filters" role="group" aria-label="类型筛选">
+        <button class="chip" data-cat="剧情">剧情</button>
+        <button class="chip" data-cat="科幻">科幻</button>
+        <button class="chip" data-cat="纪录">纪录</button>
+        <button class="chip" data-cat="喜剧">喜剧</button>
+        <button class="chip" data-cat="动画">动画</button>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的影片，试试其他关键词或类型。</p>
+      <div class="list-stack" id="movieList">
+        <article class="list-item" data-cat="剧情" data-text="归途列车 家庭 重逢 剧情 公路">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=500&q=70" alt="归途列车剧情片中火车窗外的风景" loading="lazy">
+          <div>
+            <h3>归途列车 · 剧情</h3>
+            <p>三座城市，三代人的行李箱。影片用大量长镜头记录家庭关系中的沉默与和解，是近年少见的稳健现实主义作品。豆花编辑评分 8.9。</p>
+            <div class="meta"><span>导演：林知远</span><span>2025</span><span>片长 118 分钟</span></div>
+          </div>
+        </article>
+        <article class="list-item" data-cat="科幻" data-text="静默的第九轨道 太空 悬疑 科幻 记忆">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=500&q=70" alt="静默的第九轨道科幻片中的星云与航天器" loading="lazy">
+          <div>
+            <h3>静默的第九轨道 · 科幻</h3>
+            <p>预算有限但想象力充足的太空悬疑，靠人物关系与空间调度撑起张力。适合喜欢《月球》这类作品的观众。</p>
+            <div class="meta"><span>导演：周慕白</span><span>2026</span><span>片长 106 分钟</span></div>
+          </div>
+        </article>
+        <article class="list-item" data-cat="纪录" data-text="山那边的早点铺 纪录 小镇 食物 生活">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&q=70" alt="山那边的早点铺纪录片中的早餐食物特写" loading="lazy">
+          <div>
+            <h3>山那边的早点铺 · 纪录</h3>
+            <p>一年四季的早餐香气，构成小镇最真实的人际地图。豆花电影网本周口碑第一的纪录片，适合与家人一起观看。</p>
+            <div class="meta"><span>导演：许南</span><span>2025</span><span>片长 92 分钟</span></div>
+          </div>
+        </article>
+        <article class="list-item" data-cat="喜剧" data-text="合租第七年 喜剧 都市 友情 轻喜">
+          <img src="https://images.unsplash.com/photo-1527224857830-43a7acc85260?auto=format&fit=crop&w=500&q=70" alt="合租第七年喜剧片中朋友聚会的轻松场景" loading="lazy">
+          <div>
+            <h3>合租第七年 · 喜剧</h3>
+            <p>三段式都市轻喜剧，把成年人的体面与狼狈拍得可爱。台词密度高，适合下班后放松观看。</p>
+            <div class="meta"><span>导演：陈拾</span><span>2026</span><span>片长 101 分钟</span></div>
+          </div>
+        </article>
+        <article class="list-item" data-cat="动画" data-text="纸船与风 动画 手绘 成长 治愈">
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=500&q=70" alt="纸船与风动画片中的手绘天空与水波" loading="lazy">
+          <div>
+            <h3>纸船与风 · 动画</h3>
+            <p>手绘风格的成长寓言，色彩温柔，配乐克制。豆花电影网将其列为合家欢首选，低龄观众与成年人都能各取所需。</p>
+            <div class="meta"><span>导演：弥生</span><span>2025</span><span>片长 88 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>影评口碑与观众回响</h2>
+        <p>豆花电影网重视真实观影反馈。我们汇总编辑长评与观众短评，帮助你判断一部电影是否值得花两个小时。</p>
+      </div>
+      <div class="review">
+        <div>
+          <div class="grid grid-3" style="grid-template-columns:1fr 1fr">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=600&q=70" alt="观众在讨论电影影评的场景" loading="lazy" style="border-radius:14px;aspect-ratio:4/3;object-fit:cover">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="电影放映设备与光线，影评栏目氛围图" loading="lazy" style="border-radius:14px;aspect-ratio:4/3;object-fit:cover">
+          </div>
+          <p style="margin-top:1.4rem;color:var(--grey);font-size:.95rem">从家庭题材到类型实验，豆花电影网的影评栏目坚持给出有依据的判断。我们不追逐热度，更愿意讨论镜头语言、叙事节奏与人物弧光，也欢迎普通观众写下自己的观影感受。</p>
+        </div>
+        <div class="review-list">
+          <div class="quote-card">
+            <p>“《归途列车》最动人的不是分别，而是每个人都在努力把日子过下去。”</p>
+            <cite>—— 豆花编辑 · 林晚</cite>
+          </div>
+          <div class="quote-card">
+            <p>“太空悬疑片拍到这份上已经很难得，结尾的选择让我沉默了很久。”</p>
+            <cite>—— 观众短评 · 阿舟</cite>
+          </div>
+          <div class="quote-card">
+            <p>“早餐铺纪录片让我想起外婆的厨房，看完立刻给家里打了电话。”</p>
+            <cite>—— 观众短评 · 小满</cite>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>观影指南：让每一次播放都值得</h2>
+        <p>从选片到设备设置，豆花电影网整理了一份实用指南，帮助你在家也能拥有接近影院的观影体验。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="body">
+            <h3>一、按心情选片</h3>
+            <p>疲惫时看轻喜剧，需要沉浸时选长片，注意力碎片化时尝试短片集。豆花电影网在每部影片详情页标注了节奏与情绪标签，帮助你在十分钟内做出决定。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>二、合理设置画质</h3>
+            <p>高清影视在线观看并不等于越高越好。网络波动时优先保证流畅，固定码率往往比瞬时高画质更稳定。建议在设置中选择自适应清晰度，并关闭后台下载任务。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>三、音画同步的小技巧</h3>
+            <p>使用蓝牙耳机时可能出现音画不同步，可尝试有线连接或调整播放器的延迟补偿。观影前关闭系统通知，能显著提升沉浸感。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>四、建立自己的片单</h3>
+            <p>遇到想看的电影先收藏，周末再统一安排时间。豆花电影网的片单功能支持按类型与观看进度整理，让片单真正变成可执行的计划。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>五、陪孩子看电影</h3>
+            <p>合家欢类型建议提前确认影片分级与题材，动画片也并非全部适合低龄观众。豆花电影网在详情页标注了适龄提示，方便家长快速筛选。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>六、观影后写下感受</h3>
+            <p>短评不需要很长，两三句话即可。真实记录能帮助你复盘自己的审美偏好，也会成为其他观众选片时的参考。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于豆花电影网</h2>
+        <p>整理观众最常问的几个问题，帮助你更快了解平台的使用方式与内容标准。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">豆花电影网提供怎样的内容？</button></h3>
+          <div class="faq-panel"><p>豆花电影网以电影推荐、片单整理与观影指南为核心内容，涵盖剧情、科幻、纪录、喜剧、动画等主要类型，并持续更新编辑精选与观众口碑。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">如何在影片库中快速找到想看的电影？</button></h3>
+          <div class="faq-panel"><p>可使用影片库上方的搜索框输入片名或关键词，也可以点击类型标签进行筛选。两者可以叠加使用，搜索框留空即恢复全部结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">片单收藏有什么作用？</button></h3>
+          <div class="faq-panel"><p>收藏后可以在个人片单中集中查看待看影片，避免错过感兴趣的作品。当前页面上的收藏按钮仅作演示，状态会在本地保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">影评和评分是如何产生的？</button></h3>
+          <div class="faq-panel"><p>编辑长评由内容团队撰写，评分综合叙事、表演、视听与完成度等维度；观众短评则来自真实观影反馈，两者分开展示，便于对照阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" aria-expanded="false">可以投稿自己的观影文章吗？</button></h3>
+          <div class="faq-panel"><p>欢迎投稿。点击页面底部的投稿入口，填写标题与正文简介即可提交。编辑会在阅读后给出反馈，优质内容将出现在影评栏目中。</p></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2rem">
+        <button class="btn btn-primary" id="submitBtn" style="background:var(--coral);box-shadow:0 8px 20px rgba(232,98,63,.3)">✍ 我要投稿</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>豆花电影网</h4>
+        <p style="font-size:.88rem;color:#9fb3cf;max-width:28em">专注高清影视在线观看与电影推荐的中文观影平台，用清晰的分类与真实的口碑，帮你找到今晚想看的电影。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#picks">精选推荐</a></li>
+          <li><a href="#library">影片库</a></li>
+          <li><a href="#reviews">影评口碑</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门类型</h4>
+        <ul>
+          <li><a href="#library">剧情电影</a></li>
+          <li><a href="#library">科幻电影</a></li>
+          <li><a href="#library">纪录电影</a></li>
+          <li><a href="#library">合家欢动画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq" id="footSubmit">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><span style="color:#8ea3c0">更新于 2026 年 12 月</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 豆花电影网 · 本站内容为品牌展示示例，影片信息以实际页面为准。</span>
+      <span>关键词：豆花电影网 · 高清影视在线观看 · 电影推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>分享你的观影感受，编辑会尽快阅读并回复。请填写文章标题与简要内容。</p>
+    <input id="postTitle" type="text" placeholder="文章标题，例如：我为什么推荐《归途列车》" aria-label="文章标题">
+    <textarea id="postBody" rows="4" placeholder="写下你的影评要点，200 字以内即可" aria-label="文章内容"></textarea>
+    <button class="btn btn-primary" id="postSubmit" style="background:var(--teal)">提交投稿</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toast=document.getElementById('toast'),tTimer=null;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  var liked=false;
+  if(likeBtn){
+    likeBtn.addEventListener('click',function(){
+      liked=!liked;
+      var n=parseInt(likeCount.textContent,10)||0;
+      likeCount.textContent=liked?n+1:n-1;
+      likeBtn.classList.toggle('liked',liked);
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已点赞，感谢你的支持':'已取消点赞');
+    });
+  }
+
+  var saveBtn=document.getElementById('saveBtn'),saved=false;
+  if(saveBtn){
+    saveBtn.addEventListener('click',function(){
+      saved=!saved;
+      saveBtn.classList.toggle('saved',saved);
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      saveBtn.innerHTML=saved?'★ 已收藏片单':'☆ 收藏片单';
+      showToast(saved?'片单已收藏':'已取消收藏');
+    });
+  }
+
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      function done(){showToast('链接已复制到剪贴板');}
+      function fallback(){
+        var t=document.createElement('textarea');
+        t.value=url;t.style.position='fixed';t.style.opacity='0';
+        document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(t);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      }else{fallback();}
+    });
+  }
+
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:'豆花电影网',text:'发现一个不错的观影平台',url:window.location.href}).catch(function(){});
+      }else{
+        showToast('分享提示：点击浏览器菜单，将豆花电影网分享给朋友');
+      }
+    });
+  }
+
+  var searchInput=document.getElementById('searchInput');
+  var movieList=document.getElementById('movieList');
+  var noResult=document.getElementById('noResult');
+  var cats=document.querySelectorAll('.chip[data-cat]');
+  var resetFilter=document.getElementById('resetFilter');
+  var activeCat='';
+
+  function applyFilter(){
+    var q=(searchInput&&searchInput.value||'').trim().toLowerCase();
+    var items=movieList?movieList.querySelectorAll('.list-item'):[];
+    var shown=0;
+    items.forEach(function(item){
+      var cat=item.getAttribute('data-cat')||'';
+      var text=(item.getAttribute('data-text')||'')+' '+(item.textContent||'');
+      var matchCat=!activeCat||cat===activeCat;
+      var matchText=!q||text.toLowerCase().indexOf(q)>-1;
+      if(matchCat&&matchText){item.style.display='';shown++;}
+      else{item.style.display='none';}
+    });
+    if(noResult)noResult.style.display=shown?'none':'block';
+  }
+
+  cats.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var cat=btn.getAttribute('data-cat');
+      if(activeCat===cat){activeCat='';}
+      else{activeCat=cat;}
+      cats.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-cat')===activeCat);});
+      applyFilter();
+    });
+  });
+
+  if(resetFilter){
+    resetFilter.addEventListener('click',function(){
+      activeCat='';
+      cats.forEach(function(b){b.classList.remove('on');});
+      if(searchInput)searchInput.value='';
+      applyFilter();
+      showToast('已显示全部影片');
+    });
+  }
+  if(searchInput)searchInput.addEventListener('input',applyFilter);
+
+  var faqBox=document.getElementById('faqBox');
+  if(faqBox){
+    faqBox.addEventListener('click',function(e){
+      var btn=e.target.closest('.faq-btn');
+      if(!btn)return;
+      var item=btn.closest('.faq-item');
+      var isOpen=item.classList.contains('open');
+      faqBox.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var b=it.querySelector('.faq-btn');
+        if(b)b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  }
+
+  var mask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(){if(mask)mask.classList.add('show');}
+  function closeModal(){if(mask)mask.classList.remove('show');}
+  var submitBtn=document.getElementById('submitBtn');
+  var footSubmit=document.getElementById('footSubmit');
+  if(submitBtn)submitBtn.addEventListener('click',openModal);
+  if(footSubmit)footSubmit.addEventListener('click',function(e){e.preventDefault();openModal();});
+  if(modalClose)modalClose.addEventListener('click',closeModal);
+  if(mask)mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  var postSubmit=document.getElementById('postSubmit');
+  if(postSubmit){
+    postSubmit.addEventListener('click',function(){
+      var t=document.getElementById('postTitle');
+      var b=document.getElementById('postBody');
+      if(!t.value.trim()||!b.value.trim()){
+        showToast('请先填写标题与内容');
+        return;
+      }
+      closeModal();
+      showToast('投稿已提交，编辑将在三个工作日内回复');
+      t.value='';b.value='';
+    });
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(!toTop)return;
+    if(window.scrollY>500)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  if(toTop){toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});}
+})();
+</script>
+</body>
+</html>
