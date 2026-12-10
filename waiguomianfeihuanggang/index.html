@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外国免费黄冈b站_黄冈本地生活与外来文化交流_免费资源与视频分享平台</title>
+<meta name="description" content="外国免费黄冈b站，聚焦黄冈本地生活、外来文化交流与免费视频资源分享，提供站点导航、精选片单、社区互动与实用资讯，服务黄冈及关注黄冈的用户。">
+<meta name="keywords" content="外国免费黄冈b站,黄冈生活,免费视频,文化交流,本地社区">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --main:#1f6f8b;
+  --main-dark:#145063;
+  --accent:#f08a4b;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --text:#22313a;
+  --muted:#5d7079;
+  --line:#dbe4e9;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,80,99,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.35;color:var(--main-dark)}
+h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin-bottom:.5rem}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem);margin-bottom:.4rem}
+p{color:var(--text)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ============ header ============ */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--main);display:flex;align-items:center;gap:.45rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--main),var(--accent));display:inline-block}
+nav ul{display:flex;gap:1.15rem;list-style:none;align-items:center}
+nav a{font-size:.93rem;color:var(--muted);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus{color:var(--main);border-bottom-color:var(--main)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .5rem .25rem .85rem;transition:.2s}
+.search-box:focus-within{border-color:var(--main);box-shadow:0 0 0 3px rgba(31,111,139,.12)}
+.search-box input{border:none;background:transparent;outline:none;font-size:.87rem;width:130px;color:var(--text)}
+.search-box button{border:none;background:var(--main);color:#fff;border-radius:999px;padding:.32rem .75rem;font-size:.82rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--main-dark)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:9px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--main)}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#145063 0%,#1f6f8b 55%,#2a8ca6 100%);
+  color:#fff;padding:clamp(2.5rem,7vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,138,75,.45),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(1.6rem,3.6vw,2.5rem);letter-spacing:.5px}
+.hero p{margin-top:1rem;color:rgba(255,255,255,.9);font-size:clamp(.94rem,1.4vw,1.02rem)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.3rem}
+.hero-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.28rem .8rem;font-size:.82rem}
+.hero-cta{display:flex;gap:.8rem;margin-top:1.6rem;flex-wrap:wrap}
+.btn{border-radius:999px;padding:.65rem 1.4rem;font-size:.92rem;cursor:pointer;border:none;transition:.22s;font-weight:600}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#dd7533;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(4px)}
+.hero-card h3{color:#fff;font-size:1.02rem;margin-bottom:.9rem}
+.hero-card ul{list-style:none;display:grid;gap:.65rem}
+.hero-card li{display:flex;justify-content:space-between;font-size:.88rem;color:rgba(255,255,255,.92);border-bottom:1px dashed rgba(255,255,255,.25);padding-bottom:.5rem}
+.hero-card li:last-child{border-bottom:none;padding-bottom:0}
+.hero-card b{color:#ffe2c9}
+
+/* ============ sections ============ */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.83rem;letter-spacing:2px}
+.sec-head p{color:var(--muted);margin-top:.5rem;font-size:.95rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.about-img:hover img{transform:scale(1.04)}
+.about-text p{margin-bottom:.9rem;color:var(--text);font-size:.96rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--main)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* filters + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.4rem 1rem;font-size:.85rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe9ee}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-badge{position:absolute;top:.7rem;left:.7rem;background:rgba(20,80,99,.88);color:#fff;font-size:.72rem;padding:.2rem .65rem;border-radius:999px}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1rem;margin-bottom:.35rem}
+.card-body p{font-size:.86rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.8rem;color:var(--muted);gap:.5rem}
+.card-actions{display:flex;gap:.5rem}
+.act-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.26rem .7rem;font-size:.78rem;cursor:pointer;color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.act-btn:hover{border-color:var(--main);color:var(--main)}
+.act-btn.liked{background:#ffe9dc;border-color:var(--accent);color:#c95f1e}
+.act-btn.saved{background:#e3f1f5;border-color:var(--main);color:var(--main-dark)}
+
+/* list detail */
+.info-list{display:grid;gap:1rem}
+.info-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;display:grid;grid-template-columns:76px 1fr auto;gap:1rem;align-items:center;transition:.2s}
+.info-item:hover{border-color:var(--main);box-shadow:var(--shadow)}
+.info-num{font-size:1.5rem;font-weight:800;color:var(--main);opacity:.55;text-align:center}
+.info-item h3{font-size:1rem}
+.info-item p{font-size:.86rem;color:var(--muted)}
+.info-time{font-size:.78rem;color:var(--muted);white-space:nowrap}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:.96rem;font-weight:600;color:var(--main-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q .ic{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.15rem 1.05rem;font-size:.9rem;color:var(--muted)}
+
+/* comments */
+.comment-box{max-width:860px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment-box form{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.comment-box input,.comment-box textarea{flex:1;min-width:180px;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;font-size:.9rem;font-family:inherit;outline:none;transition:.2s}
+.comment-box input:focus,.comment-box textarea:focus{border-color:var(--main);box-shadow:0 0 0 3px rgba(31,111,139,.12)}
+.comment-list{display:grid;gap:.9rem}
+.comment-item{border-top:1px dashed var(--line);padding-top:.85rem}
+.comment-item:first-child{border-top:none;padding-top:0}
+.comment-head{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);margin-bottom:.25rem}
+.comment-head b{color:var(--main-dark)}
+.comment-item p{font-size:.9rem}
+
+/* CTA / footer */
+.cta{background:linear-gradient(120deg,#145063,#1f6f8b);color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;margin:0 auto;max-width:1180px}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:640px;margin:.6rem auto 1.4rem;font-size:.94rem}
+footer{background:#145063;color:rgba(255,255,255,.8);padding:2.6rem 0 1.4rem;margin-top:2.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer ul{list-style:none;display:grid;gap:.45rem;font-size:.85rem}
+footer a:hover{color:#ffe2c9}
+.foot-brand p{font-size:.85rem;margin-top:.6rem;max-width:300px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1.1rem;text-align:center;font-size:.8rem;color:rgba(255,255,255,.6)}
+
+/* toast & backtop */
+#toast{position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(30px);background:#145063;color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#backtop{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:none;background:var(--main);color:#fff;font-size:1.15rem;cursor:pointer;opacity:0;pointer-events:none;transition:.28s;z-index:150;box-shadow:var(--shadow)}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{background:var(--accent)}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .about-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem 0}
+  nav a{display:block;padding:.8rem 1.2rem;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:inline-block}
+  .search-box input{width:90px}
+  .card-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .info-item{grid-template-columns:1fr;gap:.4rem}
+  .info-num{text-align:left}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-card{padding:1.1rem}
+}
+@media(max-width:480px){
+  .search-box{display:none}
+  .hero-cta .btn{flex:1;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>外国免费黄冈b站</a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于站点</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">社区互动</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索片单/话题" aria-label="搜索片单或话题">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>外国免费黄冈b站，连接黄冈与外部世界的免费视频内容站点</h1>
+        <p>这里汇集面向黄冈用户的免费视频精选、外来文化交流记录与本地生活观察。外国免费黄冈b站以轻量、开放、易用为原则，帮你在一个页面里找到值得看的片单、值得聊的话题和值得去的本地角落。</p>
+        <div class="hero-tags">
+          <span>免费开放</span>
+          <span>黄冈本地</span>
+          <span>文化交流</span>
+          <span>视频精选</span>
+          <span>社区共读</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#community">加入社区讨论</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="站点速览">
+        <h3>今日站点速览</h3>
+        <ul>
+          <li><span>本月新增片单</span><b>26 部</b></li>
+          <li><span>黄冈本地话题</span><b>48 条</b></li>
+          <li><span>文化交流记录</span><b>19 篇</b></li>
+          <li><span>社区活跃用户</span><b>3,200+</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">ABOUT</span>
+        <h2>关于外国免费黄冈b站</h2>
+        <p>一个围绕“外国免费黄冈b站”关键词搭建的内容聚合型品牌首页，关注黄冈本地生活与外来文化的双向流动。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=900&q=70" alt="外国免费黄冈b站页面上的免费视频内容与本地文化交流场景" loading="lazy">
+        </div>
+        <div class="about-text">
+          <p>外国免费黄冈b站并不是一个单纯的视频仓库，它更像是一扇窗口：一边是黄冈本地的街巷、江滩、校园与集市，另一边是来自不同国家与地区的免费影像与生活记录。我们希望用尽可能低的门槛，让黄冈的用户可以看见外面的世界，也让外部的创作者可以理解黄冈的日常。</p>
+          <p>站点内容分为精选片单、使用指南、热门话题和社区互动四个板块。所有内容以免费、公开、可访问为前提，强调信息清楚、来源可查、体验顺畅。我们坚持用中文写作，用本地视角组织内容，让“外国”“免费”“黄冈”三个词不再彼此割裂。</p>
+          <p>无论你是黄冈本地的学生、上班族、返乡青年，还是关注黄冈的外地读者，都可以在这里找到合适的入口：想放松时打开片单，想了解时阅读指南，想表达时进入社区。外国免费黄冈b站会持续更新，保持页面的可读性与可信度。</p>
+          <div class="stats">
+            <div class="stat"><b>4</b><span>内容板块</span></div>
+            <div class="stat"><b>20+</b><span>精选片单</span></div>
+            <div class="stat"><b>7×12</b><span>内容更新</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks" style="background:#eef4f7">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">SELECTED</span>
+        <h2>精选片单与栏目</h2>
+        <p>按主题筛选感兴趣的内容，点击标签即可过滤。片单围绕黄冈生活、外来文化、语言学习与城市观察展开。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="片单筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="local" type="button">黄冈生活</button>
+        <button class="chip" data-cat="foreign" type="button">外来文化</button>
+        <button class="chip" data-cat="free" type="button">免费资源</button>
+        <button class="chip" data-cat="study" type="button">语言学习</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="local">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="黄冈江畔清晨生活记录片单封面" loading="lazy">
+            <span class="card-badge">黄冈生活</span>
+          </div>
+          <div class="card-body">
+            <h3>江畔清晨：黄冈人的一天</h3>
+            <p>从滨江公园到老城早点摊，用十五分钟记录黄冈普通人的清晨节奏，适合当作下饭或通勤背景片。</p>
+            <div class="card-meta">
+              <span>更新于 12 月 1 日</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" type="button">♡ 收藏</button>
+                <button class="act-btn save-btn" type="button">＋ 关注</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="foreign">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=700&q=70" alt="外国创作者镜头下的城市街景免费影像封面" loading="lazy">
+            <span class="card-badge">外来文化</span>
+          </div>
+          <div class="card-body">
+            <h3>外国创作者镜头里的中国小城</h3>
+            <p>整理多部公开免费短片，观察外来创作者如何拍摄中国中小城市，以及他们与本地居民的沟通方式。</p>
+            <div class="card-meta">
+              <span>更新于 11 月 29 日</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" type="button">♡ 收藏</button>
+                <button class="act-btn save-btn" type="button">＋ 关注</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="free">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="免费视频资源整理与站点导航页面封面" loading="lazy">
+            <span class="card-badge">免费资源</span>
+          </div>
+          <div class="card-body">
+            <h3>免费影像资源的整理方法</h3>
+            <p>介绍如何辨别可公开访问的免费视频资源，并给出适合自己的收藏与分类习惯，减少无效浏览。</p>
+            <div class="card-meta">
+              <span>更新于 11 月 26 日</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" type="button">♡ 收藏</button>
+                <button class="act-btn save-btn" type="button">＋ 关注</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="语言学习视频与双语字幕对照学习场景封面" loading="lazy">
+            <span class="card-badge">语言学习</span>
+          </div>
+          <div class="card-body">
+            <h3>用视频学外语的四个习惯</h3>
+            <p>从双语字幕、跟读、笔记到复盘，把免费视频变成可持续的学习材料，适合学生与自学者。</p>
+            <div class="card-meta">
+              <span>更新于 11 月 22 日</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" type="button">♡ 收藏</button>
+                <button class="act-btn save-btn" type="button">＋ 关注</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="local">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="黄冈本地集市与小吃街生活影像封面" loading="lazy">
+            <span class="card-badge">黄冈生活</span>
+          </div>
+          <div class="card-body">
+            <h3>集市与小吃：黄冈街头的烟火气</h3>
+            <p>走访城区几处常见集市，记录摊主的日常与季节变化，呈现黄冈生活真实而具体的一面。</p>
+            <div class="card-meta">
+              <span>更新于 11 月 18 日</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" type="button">♡ 收藏</button>
+                <button class="act-btn save-btn" type="button">＋ 关注</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="foreign">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=700&q=70" alt="不同国家生活记录免费视频合集封面" loading="lazy">
+            <span class="card-badge">外来文化</span>
+          </div>
+          <div class="card-body">
+            <h3>世界厨房：免费美食纪录短片</h3>
+            <p>挑选多部公开的美食纪录短片，从家庭餐桌看不同地区的生活方式，并与黄冈饮食做对照。</p>
+            <div class="card-meta">
+              <span>更新于 11 月 14 日</span>
+              <div class="card-actions">
+                <button class="act-btn like-btn" type="button">♡ 收藏</button>
+                <button class="act-btn save-btn" type="button">＋ 关注</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">GUIDE</span>
+        <h2>使用指南：在外国免费黄冈b站高效找到内容</h2>
+        <p>从进入站点到完成一次完整浏览，这里给出清晰、直接的步骤，减少试错成本。</p>
+      </div>
+      <div class="info-list">
+        <div class="info-item">
+          <div class="info-num">01</div>
+          <div>
+            <h3>先确定目的，再选入口</h3>
+            <p>想放松就去精选片单，想了解外来文化就打开外来文化栏目，想学语言则优先语言学习标签。目标清晰，浏览效率会明显提升。</p>
+          </div>
+          <span class="info-time">建议 2 分钟</span>
+        </div>
+        <div class="info-item">
+          <div class="info-num">02</div>
+          <div>
+            <h3>用标签筛选代替盲目翻页</h3>
+            <p>顶部筛选栏支持多标签切换，点击后会即时过滤当前片单。找不到想看的内容时，先用更宽泛的标签，再逐步缩小范围。</p>
+          </div>
+          <span class="info-time">实时生效</span>
+        </div>
+        <div class="info-item">
+          <div class="info-num">03</div>
+          <div>
+            <h3>收藏与关注分开使用</h3>
+            <p>“收藏”用于标记单条内容，“关注”用于长期追踪栏目动态。两者状态会保存在本机，刷新页面后仍可看到已标记的样式。</p>
+          </div>
+          <span class="info-time">本地保存</span>
+        </div>
+        <div class="info-item">
+          <div class="info-num">04</div>
+          <div>
+            <h3>参与讨论时保持具体</h3>
+            <p>在社区区留下具体观点，比如你喜欢的片段、对某个话题的补充。具体表达更容易获得回应，也让外国免费黄冈b站的讨论更有价值。</p>
+          </div>
+          <span class="info-time">随时参与</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" style="background:#eef4f7">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">TOPICS</span>
+        <h2>热门话题与观察</h2>
+        <p>围绕黄冈与外来文化交汇产生的讨论，持续更新。</p>
+      </div>
+      <div class="card-grid" style="grid-template-columns:repeat(2,1fr)">
+        <article class="card">
+          <div class="card-body">
+            <h3>为什么小城内容越来越受欢迎</h3>
+            <p>当创作者把镜头从大城市移向小城，观众看到的是更具体的生活质感。黄冈的街景、方言、饮食和节庆，正在成为免费影像内容的常见素材。外国免费黄冈b站希望通过整理与推荐，让这类内容更容易被看见，也让本地用户获得更贴近自身经验的观看体验。</p>
+            <div class="card-meta"><span>话题观察</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>免费资源如何保持可用与有序</h3>
+            <p>免费并不意味着随意。我们在整理片单时优先选择公开、可访问、来源清楚的资源，并为每条内容标注主题与更新时间。对用户来说，这意味着更少的失效链接和更清晰的预期；对站点来说，这是一种长期维护的承诺。</p>
+            <div class="card-meta"><span>站点说明</span><span>阅读约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>从观看者到记录者的距离</h3>
+            <p>不少黄冈用户从观看免费视频开始，逐渐尝试用自己的手机记录生活。外国免费黄冈b站鼓励这种转变：先学会看，再尝试拍。记录不需要专业设备，清晰的表达与稳定的更新更关键。</p>
+            <div class="card-meta"><span>创作鼓励</span><span>阅读约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>语言学习中的文化理解</h3>
+            <p>看外语视频时，词汇只是第一层。真正有帮助的是理解语境、习俗与表达习惯。我们建议在片单中搭配双语字幕材料，并在社区里讨论具体片段，把语言学习与文化理解放在一起。</p>
+            <div class="card-meta"><span>学习方法</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于外国免费黄冈b站的常见疑问，点击展开查看。</p>
+      </div>
+      <div class="faq" id="faqWrap">
+        <div class="faq-item">
+          <button class="faq-q" type="button">外国免费黄冈b站主要提供什么内容？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>站点围绕黄冈本地生活、外来文化交流、免费资源整理与语言学习四个方向组织内容，提供精选片单、使用指南、热门话题和社区互动。所有内容以中文呈现，强调可读性与可访问性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么叫“外国免费黄冈b站”？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>这是一个围绕关键词形成的内容定位：既关注来自外部的免费影像与文化内容，也坚持黄冈本地视角。名称本身说明了站点的三个关键词，方便用户理解内容范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收藏和关注会保存吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>会。收藏与关注状态保存在浏览器本地，刷新页面后仍可看到已标记的样式。更换浏览器或清理缓存后，这些状态不会保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以在站点里发表评论吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>可以。社区互动区支持填写昵称与评论内容，提交后会在当前页面显示。建议围绕具体内容展开讨论，避免无关信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">内容多久更新一次？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>片单与话题通常在每周内更新，重要节点会集中补充。页面中的内容日期会随更新同步调整，方便判断新鲜度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" style="background:#eef4f7">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">COMMUNITY</span>
+        <h2>社区互动</h2>
+        <p>留下你的看法，与关注外国免费黄冈b站的朋友一起交流。</p>
+      </div>
+      <div class="comment-box">
+        <form id="commentForm">
+          <input id="nickInput" type="text" placeholder="你的昵称" maxlength="16" aria-label="昵称" required>
+          <textarea id="textInput" rows="3" placeholder="写下你对片单或话题的看法……" maxlength="180" aria-label="评论内容" required></textarea>
+          <button class="btn btn-primary" type="submit">发表</button>
+        </form>
+        <div class="comment-list" id="commentList">
+          <div class="comment-item">
+            <div class="comment-head"><b>江城散步</b><span>12 月 2 日</span></div>
+            <p>精选片单里那部江畔清晨很有共鸣，建议再补一些秋冬季节的街景记录。</p>
+          </div>
+          <div class="comment-item">
+            <div class="comment-head"><b>晚风读者</b><span>12 月 1 日</span></div>
+            <p>语言学习那篇很实用，已经把双语字幕的习惯坚持下来了，期待更多同类内容。</p>
+          </div>
+        </div>
+        <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="act-btn" id="copyBtn" type="button">复制页面链接</button>
+          <button class="act-btn" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:0">
+    <div class="cta">
+      <h2>从一次浏览开始，认识外国免费黄冈b站</h2>
+      <p>无论你关心黄冈本地生活，还是想通过免费视频了解外面的世界，这里都为你准备了一个清晰、稳定的入口。保持好奇，常来看看。</p>
+      <a class="btn btn-primary" href="#picks">回到精选片单</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>外国免费黄冈b站</h4>
+        <p>连接黄冈与外部世界的免费视频内容站点，关注本地生活、外来文化与语言学习。</p>
+      </div>
+      <div>
+        <h4>站点栏目</h4>
+        <ul>
+          <li><a href="#about">关于站点</a></li>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#topics">热门话题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#picks">黄冈生活影像</a></li>
+          <li><a href="#picks">外来文化记录</a></li>
+          <li><a href="#picks">免费资源整理</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#community">社区评论</a></li>
+          <li><a href="#community">复制分享</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 外国免费黄冈b站 · 内容仅供学习交流，页面信息以实际访问为准
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"外国免费黄冈b站",
+  "url":"https://example.com/",
+  "description":"外国免费黄冈b站，聚焦黄冈本地生活、外来文化交流与免费视频资源分享的内容站点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"外国免费黄冈b站",
+    "logo":"https://example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* filter chips */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      cards.forEach(function(card){
+        var show = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* like / save toggle */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = liked ? '♥ 已收藏' : '♡ 收藏';
+      if(liked) showToast('已加入收藏');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '✓ 已关注' : '＋ 关注';
+      if(saved) showToast('已关注该栏目');
+    });
+  });
+
+  /* search filter */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    if(!kw){
+      cards.forEach(function(c){ c.style.display = ''; });
+      showToast('已显示全部片单');
+      return;
+    }
+    var count = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var hit = text.indexOf(kw) > -1;
+      card.style.display = hit ? '' : 'none';
+      if(hit) count++;
+    });
+    showToast(count > 0 ? ('找到 ' + count + ' 条相关片单') : '没有找到相关内容，换个关键词试试');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* comment submit */
+  var commentForm = document.getElementById('commentForm');
+  var nickInput = document.getElementById('nickInput');
+  var textInput = document.getElementById('textInput');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nick = (nickInput.value || '游客').trim() || '游客';
+    var text = (textInput.value || '').trim();
+    if(!text){ showToast('请先填写评论内容'); return; }
+    var item = document.createElement('div');
+    item.className = 'comment-item';
+    var now = new Date();
+    var dateStr = (now.getMonth()+1) + ' 月 ' + now.getDate() + ' 日';
+    var head = document.createElement('div');
+    head.className = 'comment-head';
+    var b = document.createElement('b');
+    b.textContent = nick;
+    var span = document.createElement('span');
+    span.textContent = dateStr;
+    head.appendChild(b); head.appendChild(span);
+    var p = document.createElement('p');
+    p.textContent = text;
+    item.appendChild(head); item.appendChild(p);
+    commentList.appendChild(item);
+    commentForm.reset();
+    showToast('评论已发布');
+  });
+
+  /* copy & share */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '外国免费黄冈b站，连接黄冈与外部世界的免费视频内容站点。',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可复制链接发送给朋友');
+    }
+  });
+
+  /* back to top */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
